@@ -1,14 +1,14 @@
 Welcome to the tcn-analysis-python wiki!
 
-How to use it?
+**How to use it?**
 
 
 1. Python
    * `python tcnanalysis.py`
 2. Import
    * `import tcnanalysis as tcn`
-   * `tcn.JSONReturn('Stie') or tcn.XMLReturn('Site')`
+   * `tcn.JSONReturn('Stie')` or `tcn.XMLReturn('Site')`
 
-(PS:Maybe json analysis is faster than xml.But i don't know reason?Network speed?)
+_(PS:Maybe json analysis is faster than xml.But i don't know reason?Network speed?)_
 
 
